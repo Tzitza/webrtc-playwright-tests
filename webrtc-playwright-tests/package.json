@@ -1,0 +1,16 @@
+{
+  "name": "webrtc-playwright-tests",
+  "version": "1.0.0",
+  "description": "Playwright automation for the Webcasts.com WebRTC diagnostics page",
+  "scripts": {
+    "test": "playwright test",
+    "report": "playwright show-report",
+    "install:browsers": "playwright install chromium"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.65.0",
+    "@types/node": "^26.6.6"
+  }
+}
